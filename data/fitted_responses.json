@@ -1,0 +1,313 @@
+{
+ "responses": {
+  "BTN": {
+   "BB": [
+    12.689394580623869,
+    47.40539745573561
+   ],
+   "SB": [
+    15.25423749250269,
+    6.622980362133085
+   ]
+  },
+  "CO": {
+   "BB": [
+    6.960557288916321,
+    42.09276675442493
+   ],
+   "BTN": [
+    9.34650460077744,
+    7.971032144008502
+   ],
+   "SB": [
+    12.16341693634055,
+    7.054008200997145
+   ]
+  },
+  "HJ": {
+   "BB": [
+    4.774897903527651,
+    42.15043699628253
+   ],
+   "BTN": [
+    6.62122698016011,
+    8.231936033384892
+   ],
+   "CO": [
+    8.900084303519552,
+    4.377216132754949
+   ],
+   "SB": [
+    6.936416121167582,
+    7.484502754596956
+   ]
+  },
+  "SB": {
+   "BB": [
+    14.436619359174275,
+    55.68309608080945
+   ]
+  },
+  "UTG": {
+   "BB": [
+    2.4901708222618577,
+    36.479106265461084
+   ],
+   "BTN": [
+    4.142011965675583,
+    8.843570444165191
+   ],
+   "CO": [
+    4.933920691210661,
+    5.128883936802577
+   ],
+   "HJ": [
+    4.651162798419605,
+    3.878602517361224
+   ],
+   "SB": [
+    4.357798441073156,
+    7.307251324935972
+   ]
+  }
+ },
+ "call_elasticity": 0.7686068010531901,
+ "elasticity_ci95": [
+  0.6,
+  1.0
+ ],
+ "log_loss": {
+  "Pooled rates (no position info)": {
+   "train": 0.7361120098191598,
+   "test": 0.7341048075262414
+  },
+  "v1 hand-set guesses": {
+   "train": 0.646189892937565,
+   "test": 0.6509181108959924
+  },
+  "Fitted per seat pair, no size effect": {
+   "train": 0.6201883722117442,
+   "test": 0.6282764893183662
+  },
+  "Fitted per seat pair + call elasticity": {
+   "train": 0.6191889255420784,
+   "test": 0.6263719171862504
+  }
+ },
+ "n_train": 15083,
+ "n_test": 6802,
+ "calibration": [
+  {
+   "opener": "BTN",
+   "responder": "BB",
+   "n": 465,
+   "pred_3bet": 0.1269,
+   "obs_3bet": 0.1118,
+   "pred_call": 0.5007,
+   "obs_call": 0.5032
+  },
+  {
+   "opener": "BTN",
+   "responder": "SB",
+   "n": 576,
+   "pred_3bet": 0.1525,
+   "obs_3bet": 0.1146,
+   "pred_call": 0.0698,
+   "obs_call": 0.0781
+  },
+  {
+   "opener": "CO",
+   "responder": "BB",
+   "n": 432,
+   "pred_3bet": 0.0696,
+   "obs_3bet": 0.0694,
+   "pred_call": 0.4639,
+   "obs_call": 0.5162
+  },
+  {
+   "opener": "CO",
+   "responder": "BTN",
+   "n": 631,
+   "pred_3bet": 0.0935,
+   "obs_3bet": 0.0777,
+   "pred_call": 0.088,
+   "obs_call": 0.0872
+  },
+  {
+   "opener": "CO",
+   "responder": "SB",
+   "n": 527,
+   "pred_3bet": 0.1216,
+   "obs_3bet": 0.0987,
+   "pred_call": 0.0779,
+   "obs_call": 0.0816
+  },
+  {
+   "opener": "HJ",
+   "responder": "BB",
+   "n": 327,
+   "pred_3bet": 0.0477,
+   "obs_3bet": 0.0428,
+   "pred_call": 0.469,
+   "obs_call": 0.4587
+  },
+  {
+   "opener": "HJ",
+   "responder": "BTN",
+   "n": 473,
+   "pred_3bet": 0.0662,
+   "obs_3bet": 0.074,
+   "pred_call": 0.0917,
+   "obs_call": 0.1078
+  },
+  {
+   "opener": "HJ",
+   "responder": "CO",
+   "n": 556,
+   "pred_3bet": 0.089,
+   "obs_3bet": 0.0899,
+   "pred_call": 0.0488,
+   "obs_call": 0.0594
+  },
+  {
+   "opener": "HJ",
+   "responder": "SB",
+   "n": 387,
+   "pred_3bet": 0.0694,
+   "obs_3bet": 0.0568,
+   "pred_call": 0.0834,
+   "obs_call": 0.0982
+  },
+  {
+   "opener": "SB",
+   "responder": "BB",
+   "n": 262,
+   "pred_3bet": 0.1444,
+   "obs_3bet": 0.1412,
+   "pred_call": 0.5803,
+   "obs_call": 0.542
+  },
+  {
+   "opener": "UTG",
+   "responder": "BB",
+   "n": 319,
+   "pred_3bet": 0.0249,
+   "obs_3bet": 0.0408,
+   "pred_call": 0.4065,
+   "obs_call": 0.3918
+  },
+  {
+   "opener": "UTG",
+   "responder": "BTN",
+   "n": 439,
+   "pred_3bet": 0.0414,
+   "obs_3bet": 0.0638,
+   "pred_call": 0.0987,
+   "obs_call": 0.1071
+  },
+  {
+   "opener": "UTG",
+   "responder": "CO",
+   "n": 499,
+   "pred_3bet": 0.0493,
+   "obs_3bet": 0.0601,
+   "pred_call": 0.0572,
+   "obs_call": 0.0601
+  },
+  {
+   "opener": "UTG",
+   "responder": "HJ",
+   "n": 545,
+   "pred_3bet": 0.0465,
+   "obs_3bet": 0.0514,
+   "pred_call": 0.0433,
+   "obs_call": 0.033
+  },
+  {
+   "opener": "UTG",
+   "responder": "SB",
+   "n": 364,
+   "pred_3bet": 0.0436,
+   "obs_3bet": 0.0385,
+   "pred_call": 0.0815,
+   "obs_call": 0.0852
+  }
+ ],
+ "range_shape": [
+  {
+   "cell": "BTN vs BB",
+   "3bet_in_top_t": 0.634,
+   "call_in_band": 0.824
+  },
+  {
+   "cell": "BTN vs SB",
+   "3bet_in_top_t": 0.747,
+   "call_in_band": 0.317
+  },
+  {
+   "cell": "CO vs BB",
+   "3bet_in_top_t": 0.511,
+   "call_in_band": 0.806
+  },
+  {
+   "cell": "CO vs BTN",
+   "3bet_in_top_t": 0.494,
+   "call_in_band": 0.427
+  },
+  {
+   "cell": "CO vs SB",
+   "3bet_in_top_t": 0.661,
+   "call_in_band": 0.52
+  },
+  {
+   "cell": "HJ vs BB",
+   "3bet_in_top_t": 0.51,
+   "call_in_band": 0.817
+  },
+  {
+   "cell": "HJ vs BTN",
+   "3bet_in_top_t": 0.563,
+   "call_in_band": 0.6
+  },
+  {
+   "cell": "HJ vs CO",
+   "3bet_in_top_t": 0.59,
+   "call_in_band": 0.242
+  },
+  {
+   "cell": "HJ vs SB",
+   "3bet_in_top_t": 0.671,
+   "call_in_band": 0.482
+  },
+  {
+   "cell": "SB vs BB",
+   "3bet_in_top_t": 0.445,
+   "call_in_band": 0.844
+  },
+  {
+   "cell": "UTG vs BB",
+   "3bet_in_top_t": 0.531,
+   "call_in_band": 0.759
+  },
+  {
+   "cell": "UTG vs BTN",
+   "3bet_in_top_t": 0.371,
+   "call_in_band": 0.626
+  },
+  {
+   "cell": "UTG vs CO",
+   "3bet_in_top_t": 0.372,
+   "call_in_band": 0.432
+  },
+  {
+   "cell": "UTG vs HJ",
+   "3bet_in_top_t": 0.395,
+   "call_in_band": 0.278
+  },
+  {
+   "cell": "UTG vs SB",
+   "3bet_in_top_t": 0.519,
+   "call_in_band": 0.441
+  }
+ ]
+}

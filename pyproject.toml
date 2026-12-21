@@ -1,0 +1,24 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "poker-quant"
+version = "0.2.0"
+description = "EV model of preflop opening strategy for 6-max No-Limit Hold'em, fitted and validated on public hand histories"
+readme = "README.md"
+requires-python = ">=3.11"
+license = {text = "MIT"}
+authors = [{name = "Randy Chen"}]
+dependencies = ["numpy>=1.24", "pandas>=2.0", "tabulate>=0.9", "matplotlib>=3.7", "eval7>=0.1.10"]
+
+[project.optional-dependencies]
+dev = ["pytest>=7"]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+# eval7 uses deprecated pyparsing names; nothing to fix on our side.
+filterwarnings = ["ignore::DeprecationWarning:eval7.*", "ignore:.*deprecated - use.*"]

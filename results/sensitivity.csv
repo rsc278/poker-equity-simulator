@@ -1,0 +1,26 @@
+scenario,position,open_pct,size_bb,model_bb100
+Base case (v1),UTG,15.84,2.0,10.64
+Base case (v1),HJ,20.81,2.0,12.11
+Base case (v1),CO,29.41,2.0,14.86
+Base case (v1),BTN,47.21,2.0,20.52
+Base case (v1),SB,66.82,2.5,24.34
+No rake,UTG,21.27,2.0,14.0
+No rake,HJ,29.56,2.0,16.45
+No rake,CO,38.46,2.0,20.6
+No rake,BTN,59.88,2.0,28.65
+No rake,SB,79.19,2.5,32.09
+Opponents defend 30% wider,UTG,7.39,3.0,10.33
+Opponents defend 30% wider,HJ,8.6,3.0,11.44
+Opponents defend 30% wider,CO,12.07,3.0,13.58
+Opponents defend 30% wider,BTN,27.0,2.5,17.75
+Opponents defend 30% wider,SB,31.52,3.5,17.81
+Opponents defend 30% tighter,UTG,32.43,2.0,12.75
+Opponents defend 30% tighter,HJ,42.84,2.0,15.39
+Opponents defend 30% tighter,CO,60.18,2.0,19.73
+Opponents defend 30% tighter,BTN,91.86,2.0,30.17
+Opponents defend 30% tighter,SB,100.0,2.5,43.51
+Worse postflop player (R -0.10),UTG,6.18,3.0,9.54
+Worse postflop player (R -0.10),HJ,8.6,3.0,10.45
+Worse postflop player (R -0.10),CO,10.71,3.0,12.29
+Worse postflop player (R -0.10),BTN,34.84,2.0,15.98
+Worse postflop player (R -0.10),SB,49.92,2.5,17.62

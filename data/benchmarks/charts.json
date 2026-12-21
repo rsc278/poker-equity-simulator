@@ -1,0 +1,29 @@
+{
+  "_note": "Published free 6-max 100bb raise-first-in (RFI) charts, transcribed as range strings for evaluation only. Neither source names the solver or settings that produced it; treat them as 'published charts', not as verified solver output. Pure raise/fold, no mixed frequencies.",
+  "gtomax": {
+    "source": "GTO MAX AI, 'Free poker RTA charts' (6-max, 100bb, raked, 2.5bb opens, 3bb SB)",
+    "url": "https://gtomax.ai/free-poker-rta-charts/",
+    "retrieved": "2026-12-06",
+    "stated_pct": {"UTG": 14.3, "HJ": 18.9, "CO": 25.5, "BTN": 43.3, "SB": 44.2},
+    "ranges": {
+      "UTG": "22+, ATs+, A5s-A2s, KTs+, QTs+, JTs, T9s, 98s, AJo+, KQo",
+      "HJ": "22+, A2s+, K9s+, Q9s+, J9s+, T8s+, 98s, 87s, ATo+, KJo+",
+      "CO": "22+, A2s+, K5s+, Q8s+, J8s+, T8s+, 97s+, 87s, 76s, 65s, 54s, A8o+, KTo+, QJo",
+      "BTN": "22+, A2s+, K2s+, Q4s+, J6s+, T6s+, 95s+, 85s+, 75s+, 64s+, 54s, A2o+, K8o+, Q9o+, J9o+, T9o, 98o",
+      "SB": "22+, A2s+, K2s+, Q4s+, J5s+, T6s+, 96s+, 85s+, 74s+, 64s+, 53s+, 43s, A2o+, K8o+, Q9o+, J9o+, T9o, 98o"
+    }
+  },
+  "rangedrill": {
+    "source": "cpunk7385-sys/preflop-ranges (CC0), RangeDrill free tier. Self-described as simplified, 'tuned for memorising rather than for matching a solver to the percent'.",
+    "url": "https://github.com/cpunk7385-sys/preflop-ranges",
+    "retrieved": "2026-12-06",
+    "stated_pct": {"UTG": 14.5, "HJ": 19.2, "CO": 27.9, "BTN": 42.4, "SB": 37.6},
+    "ranges": {
+      "UTG": "55+, A2s+, K9s+, QTs+, JTs, T9s, 98s, AJo+, KQo",
+      "HJ": "44+, A2s+, K8s+, Q9s+, J9s+, T9s, 98s, 87s, 76s, ATo+, KJo+, QJo",
+      "CO": "22+, A2s+, K5s+, Q8s+, J8s+, T8s+, 97s+, 86s+, 75s+, 65s, 54s, A8o+, KTo+, QTo+, JTo",
+      "BTN": "22+, A2s+, K2s+, Q4s+, J6s+, T6s+, 96s+, 85s+, 75s+, 64s+, 54s, 43s, A2o+, K8o+, Q9o+, J9o+, T9o",
+      "SB": "22+, A2s+, K2s+, Q5s+, J7s+, T7s+, 97s+, 86s+, 75s+, 65s, 54s, A4o+, K9o+, Q9o+, J9o+, T9o"
+    }
+  }
+}
