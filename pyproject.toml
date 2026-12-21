@@ -1,5 +1,5 @@
 [build-system]
-requires = ["setuptools>=68"]
+requires = ["setuptools>=77"]
 build-backend = "setuptools.build_meta"
 
 [project]
@@ -8,7 +8,7 @@ version = "0.2.0"
 description = "EV model of preflop opening strategy for 6-max No-Limit Hold'em, fitted and validated on public hand histories"
 readme = "README.md"
 requires-python = ">=3.11"
-license = {text = "MIT"}
+license = "MIT"
 authors = [{name = "Randy Chen"}, {name = "William Crespi"}]
 dependencies = ["numpy>=1.24", "pandas>=2.0", "tabulate>=0.9", "matplotlib>=3.7", "eval7>=0.1.10"]
 
