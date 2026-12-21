@@ -192,10 +192,6 @@ tests/              18 pytest tests: EV identities, v1 regression guard, parser,
 the hand's own best size, the reply to a big-blind 3-bet (fold / call / 4-bet jam), and all-in
 equity against 1, 2, 3 and 5 random hands.
 
-## Resume bullet
+## Authors
 
-> Built a Python model of 6-max No-Limit Hold'em opening strategy (Monte Carlo equity over 169×169 hand
-> classes, card-removal-aware opponent ranges, rake). Fit opponent 3-bet/call rates by maximum likelihood on
-> 21.9k decisions from 10,000 public hand histories (held-out log loss −3.8% vs hand-set priors). Validated the
-> ranges against published charts and held-out play: the model's hand ordering beat an equity baseline
-> out of sample (Jaccard 0.71 vs 0.62), while its range width proved sensitive to opponent assumptions.
+Randy Chen and William Crespi. Released under the [MIT License](LICENSE).
